@@ -4,6 +4,7 @@ Name=Linxira Kernel Manager
 Comment=Inspect supported kernels and review fixed operation plans
 Exec=/usr/bin/linxira-kernel-manager
 Icon=linxira-kernel-manager
+StartupWMClass=linxira-kernel-manager
 Terminal=false
 Categories=Settings;
 Keywords=kernel;linux;boot;grub;initramfs;
